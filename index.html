@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Media Builder – Video Editor Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Media Builder is a dedicated video editor specializing in pacing, rhythm, and clarity for YouTube, TikTok, and corporate content." />
+  <meta name="robots" content="index,follow" />
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Single modern font (Inter) -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="Media Builder home">
+        <span class="logo-mark"></span>
+        <span class="logo-text">Media Builder</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Toggle light and dark mode"
+        >
+          <span class="theme-toggle-icon" aria-hidden="true"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-text reveal-on-scroll">
+          <p class="hero-kicker">Video Editor · Storyteller</p>
+          <h1 id="hero-title">I turn raw footage into compelling stories.</h1>
+          <p class="hero-subtitle">
+            I’m Media Builder, a dedicated video editor obsessed with pacing, rhythm,
+            and clarity. From high-retention YouTube videos to high-energy
+            TikToks and polished corporate pieces, I help your content keep
+            viewers watching.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+        </div>
+
+        <aside class="hero-media reveal-on-scroll" aria-label="Premiere screenshot">
+          <div class="portrait-wrapper">
+            <img
+              src="assets/img/poza premiere.png"
+              alt="Adobe Premiere Pro timeline edited by Gabriel"
+              loading="lazy"
+            />
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container section-inner section-split">
+        <header class="section-header reveal-on-scroll">
+          <h2 id="about-title">About</h2>
+          <p class="section-subtitle">
+            Precise edits, intentional pacing, and a clear narrative arc.
+          </p>
+        </header>
+
+        <div class="section-body reveal-on-scroll">
+          <p>
+            Hi! I’m Media Builder, a dedicated video editor obsessed with pacing,
+            rhythm, and clarity. Whether you’re looking to boost your YouTube
+            retention, create high-energy TikToks, or produce a polished
+            corporate presentation, I’m here to turn your raw footage into a
+            masterpiece.
+          </p>
+          <p>
+            I work primarily in <strong>Adobe Premiere Pro</strong>, with a
+            strong focus on clean cuts, tasteful transitions, and audio that
+            feels as tight as the visuals. My process is collaborative and
+            detail-driven: I treat every frame as an opportunity to hold
+            attention and move the story forward.
+          </p>
+
+          <div class="about-grid">
+            <div class="about-card">
+              <h3>Editing in Premiere Pro</h3>
+              <p>
+                Efficient, non-destructive workflows, nested sequences, and
+                color-consistent grading to ensure flexible timelines and
+                high-quality exports.
+              </p>
+            </div>
+            <div class="about-card">
+              <h3>Masking & Focus</h3>
+              <p>
+                Masking to guide attention, isolate subjects, and subtly enhance
+                key on-screen elements without overwhelming your audience.
+              </p>
+            </div>
+            <div class="about-card">
+              <h3>Syncing with Music</h3>
+              <p>
+                Cuts that lock to the beat, accents that land on transitions,
+                and sound design that elevates the emotional core of your story.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work / Portfolio -->
+    <section class="section section-alt" id="work" aria-labelledby="work-title">
+      <div class="container section-inner">
+        <header class="section-header reveal-on-scroll">
+          <h2 id="work-title">Selected Work</h2>
+          <p class="section-subtitle">
+            A snapshot of recent edits.
+          </p>
+        </header>
+
+        <div class="portfolio-grid">
+          <!-- PROJECT 1 -->
+          <article class="project-card reveal-on-scroll">
+            <div class="project-media">
+              <video
+                src="assets/img/Ronaldo.mp4"
+                controls
+                preload="metadata"
+                style="margin-top: 0.65rem; width: 100%; border-radius: 14px;"
+              >
+                Your browser does not support the video tag.
+              </video>
+            </div>
+            <div class="project-content">
+              <h3>YouTube Deep-Dive Edit</h3>
+              <p>
+                Short-form YouTube episode cut down with tight pacing, clean
+                jump-cuts, motion graphics for key moments, and audio cleanup
+                for clarity.
+              </p>
+              <a
+                href="#"
+                class="project-link"
+                aria-label="View YouTube Deep-Dive Edit project"
+              >
+                View project
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 2 -->
+          <article class="project-card reveal-on-scroll">
+            <div class="project-media">
+              <video
+                src="assets/img/Nuno mendes.mp4"
+                controls
+                preload="metadata"
+                style="width: 100%; border-radius: 14px;"
+              >
+                Your browser does not support the video tag.
+              </video>
+            </div>
+            <div class="project-content">
+              <h3>TikTok / Reels Montage</h3>
+              <p>
+                High-energy vertical edit optimized for retention with beat
+                matching, bold captions, and snappy on-beat transitions.
+              </p>
+              <a
+                href="#"
+                class="project-link"
+                aria-label="View TikTok / Reels Montage project"
+              >
+                View project
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section
+      class="section"
+      id="testimonials"
+      aria-labelledby="testimonials-title"
+    >
+      <div class="container section-inner">
+        <header class="section-header reveal-on-scroll">
+          <h2 id="testimonials-title">What Clients Say</h2>
+          <p class="section-subtitle">
+            Placeholder testimonials – replace with your clients’ words.
+          </p>
+        </header>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal-on-scroll">
+            <div class="testimonial-avatar" aria-hidden="true">
+              <span>AR</span>
+            </div>
+            <div class="testimonial-content">
+              <p class="testimonial-quote">
+                “Media Builder took our raw, messy footage and turned it into a
+                YouTube episode that actually kept viewers watching until the
+                end. Pacing, graphics, and sound were all on point.”
+              </p>
+              <p class="testimonial-name">Alex R. · YouTube Creator</p>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal-on-scroll">
+            <div class="testimonial-avatar" aria-hidden="true">
+              <span>LM</span>
+            </div>
+            <div class="testimonial-content">
+              <p class="testimonial-quote">
+                “Our TikTok ads finally feel as dynamic as our brand. Media Builder’s
+                timing with music and snappy cuts made a real difference in
+                performance.”
+              </p>
+              <p class="testimonial-name">Laura M. · Marketing Manager</p>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal-on-scroll">
+            <div class="testimonial-avatar" aria-hidden="true">
+              <span>DS</span>
+            </div>
+            <div class="testimonial-content">
+              <p class="testimonial-quote">
+                “Professional, communicative, and detail-oriented. The final
+                corporate video felt premium without being overproduced.”
+              </p>
+              <p class="testimonial-name">Daniel S. · Operations Lead</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container section-inner section-split">
+        <header class="section-header reveal-on-scroll">
+          <h2 id="contact-title">Let’s Work Together</h2>
+          <p class="section-subtitle">
+            Tell me about your project, timeline, and goals.
+          </p>
+        </header>
+
+        <div class="section-body contact-layout">
+          <form
+            class="contact-form reveal-on-scroll"
+            id="contact-form"
+            novalidate
+            aria-describedby="contact-note"
+          >
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+              />
+              <p class="field-error" data-error-for="name"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+              <p class="field-error" data-error-for="email"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+              ></textarea>
+              <p class="field-error" data-error-for="message"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              Send Message
+            </button>
+            <p id="contact-note" class="form-note">
+              This form uses client-side validation only. Hook it up to your
+              preferred email or backend service when you’re ready.
+            </p>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <aside class="contact-details reveal-on-scroll">
+            <h3>Quick Notes</h3>
+            <ul class="contact-list">
+              <li>Based in Romania</li>
+              <li>Available for remote collaborations worldwide</li>
+              <li>Comfortable working with tight timelines</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Media Builder. All rights reserved.</p>
+      <a href="#top" class="back-to-top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
